@@ -1,6 +1,6 @@
 This page shows the distribution graphs of 12 audio features reported by Spotify's API for my personal playlist [IDEK](https://open.spotify.com/playlist/2I0tFWHjXJg81fLYTg3KWX?si=f557634f347d45f7). The playlist has ~1400 tracks.
 
-![danceability_dist](https://user-images.githubusercontent.com/18174572/167264893-e05abd78-6971-4a3a-b009-dcf5b419d478.png)
+![danceability_dist](https://user-images.githubusercontent.com/18174572/167265013-e40e0a45-74f1-47de-b968-f1ed338f3021.png)
 ![mode_dist](https://user-images.githubusercontent.com/18174572/167264874-fa487441-05a7-4a9a-9377-42daadeb0f70.png)
 ![instrumentalness_dist](https://user-images.githubusercontent.com/18174572/167264877-73a8cd1e-2f9d-4430-8c55-d93bc74afd4b.png)
 ![acousticness_dist](https://user-images.githubusercontent.com/18174572/167264878-5fdff6a6-692b-4af4-9173-456b4c84c220.png)
